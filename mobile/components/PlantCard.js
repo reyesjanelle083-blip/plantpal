@@ -2,9 +2,10 @@ import React from 'react';
 import { View, Text, StyleSheet } from 'react-native';
 
 export default function PlantCard({ name, moisture, status, icon }) {
+  const needsWater = status?.toLowerCase() === 'needs water';
+  
   return (
-    <View style={styles.card}>
-
+    <View style={[styles.card, needsWater && styles.cardNeedsWater]}>
       <View style={styles.iconBox}>
         <Text style={styles.icon}>{icon}</Text>
       </View>
@@ -44,6 +45,13 @@ const styles = StyleSheet.create({
     padding: 14,
     marginBottom: 12,
   },
+
+  cardNeedsWater: {
+      backgroundColor: 'rgb(238, 250, 243)',
+      borderLeftColor: '#rgb(118, 158, 134)',
+      borderLeftWidth: 3,
+      borderWidth: 1.5,
+    },
 
   iconBox: {
     width: 60,
