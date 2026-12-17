@@ -89,6 +89,7 @@ const styles = StyleSheet.create({
     fontWeight: 'bold',
     color: '#123F3D',
     marginBottom: 20,
+    paddingTop: 50,
   },
   welcome: {
     backgroundColor: '#125452',

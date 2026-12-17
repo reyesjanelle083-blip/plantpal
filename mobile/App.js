@@ -13,11 +13,7 @@ export default function App() {
         <Stack.Screen
           name="Home"
           component={HomeScreen}
-          options={{
-            title: 'PlantPal 🌱',
-            headerStyle: { backgroundColor: '#EFF5F0' },
-            headerTintColor: '#123F3D',
-          }}
+          options={{ headerShown: false }}
         />
         <Stack.Screen
           name="Detail"
